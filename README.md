@@ -6,6 +6,9 @@
 It acts as a centralized **operating layer for healthcare systems**, combining analytics, forecasting, and live capacity tracking into a single interface.
 
 ---
+🌐 Live Demo
+
+Visit Med Insight Dashboard:https://med-insight.onrender.com
 
 ## **🚀 Mission**
 
